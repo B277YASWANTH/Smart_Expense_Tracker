@@ -151,7 +151,7 @@ The application will open in your browser.
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/smart-expense-calculator.git
+git clone [https://github.com/yourusername/smart-expense-calculator.git](https://github.com/B277YASWANTH/Smart_Expense_Tracker)
 ```
 
 Navigate into the project:
